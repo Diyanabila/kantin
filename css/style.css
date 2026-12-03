@@ -1,0 +1,68 @@
+
+/* Kotak tidak terlebih lebar di telefon */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f4f7fb;
+  color: #1b2430;
+}
+
+.bar-atas {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  background: #0175c2;
+  color: white;
+}
+
+.bar-atas h1 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.bar-atas img {
+  border-radius: 8px;
+  background: white;
+}
+
+.kandungan {
+  padding: 16px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.tarikh {
+  color: #5b6b7f;
+  margin: 0 0 8px;
+}
+
+.senarai-menu {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.kad-menu {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 16px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.08);
+}
+
+.harga {
+  font-weight: bold;
+  color: #0175c2;
+}
+
+.nota-kaki {
+  font-size: 13px;
+  color: #5b6b7f;
+}
