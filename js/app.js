@@ -37,3 +37,30 @@ for (const item of menu) {
 }
 
 console.log('App Kantin KVKS sedia. Bilangan menu:', menu.length);
+
+
+// Daftar Service Worker
+if ('serviceWorker' in navigator) {
+
+  window.addEventListener('load', () => {
+
+    navigator.serviceWorker.register('./sw.js')
+
+      .then((registration) => {
+        console.log(
+          'PWA berjaya didaftarkan:',
+          registration.scope
+        );
+      })
+
+      .catch((error) => {
+        console.log(
+          'Pendaftaran PWA gagal:',
+          error
+        );
+      });
+
+  });
+
+}
+
