@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.diyanabila.kantinkvks",
+        "sha256_cert_fingerprints": ["01:5E:FE:1F:8A:28:2D:53:67:2C:19:20:1A:49:24:FB:C4:8C:08:85:1B:9F:09:62:D7:22:3F:1F:E5:70:81:3D"]
+      }
+    }]
