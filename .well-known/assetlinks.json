@@ -1,8 +1,16 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.diyanabila.kantinkvks",
-        "sha256_cert_fingerprints": ["01:5E:FE:1F:8A:28:2D:53:67:2C:19:20:1A:49:24:FB:C4:8C:08:85:1B:9F:09:62:D7:22:3F:1F:E5:70:81:3D"]
-      }
-    }]
+
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.diyanabila.kantinkvks",
+      "sha256_cert_fingerprints": [
+        "01:5E:FE:1F:8A:28:2D:53:67:2C:19:20:1A:49:24:FB:C4:8C:08:85:1B:9F:09:62:D7:22:3F:1F:E5:70:81:3D",
+        "70:C3:07:17:9C:F0:B7:3C:6D:76:26:73:69:36:92:CE:17:67:E7:C1:05:82:03:48:96:9E:C8:98:22:89:ED:E0"
+      ]
+    }
+  }
+]
